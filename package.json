@@ -1,0 +1,17 @@
+{
+  "name": "telegram-concursos",
+  "version": "0.1.0",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tarsislimadev/telegram-concursos.git"
+  },
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/tarsislimadev/telegram-concursos/issues"
+  },
+  "homepage": "https://github.com/tarsislimadev/telegram-concursos#readme"
+}
